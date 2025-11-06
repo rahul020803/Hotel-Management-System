@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Management System</title>
+  <link rel="stylesheet" href="Tr1mstyle.css" />
+</head>
+<body>
+  <header>
+    <h1>Booking History</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="management.html">Management</a>
+      <a href="history.html">History</a>
+      <button onclick="logoutUser()" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <table id="historyTable" class="styled-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Room Type</th>
+          <th>Check-In</th>
+          <th>Check-Out</th>
+          <th>Food Selected</th>
+          <th>Total Bill</th>
+        </tr>
+      </thead>
+      <tbody id="historyData">
+        <!-- Filled dynamically by JS -->
+      </tbody>
+    </table>
+  </main>
+ <button id="clearHistoryBtn" class="action-btn">Clear History</button>
+<footer>
+    <p>&copy; 2025 Hotel Paradise</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Fill History Table
+    function initHistoryPage() {
+      const tbody = document.getElementById("historyData");
+      if (!tbody) return;
+
+      const bookingHistory = JSON.parse(localStorage.getItem("bookingHistory")) || [];
+      tbody.innerHTML = "";
+
+      if (bookingHistory.length === 0) {
+        tbody.innerHTML = "<tr><td colspan='6'>No History Available</td></tr>";
+        return;
+      }
+
+      bookingHistory.forEach(booking => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${booking.name}</td>
+          <td>${booking.roomType}</td>
+          <td>${booking.checkIn}</td>
+          <td>${booking.checkOut}</td>
+          <td>${booking.selectedFoods.join(", ") || "None"}</td>
+          <td>₹${booking.totalBill}</td>
+        `;
+        tbody.appendChild(row);
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", initHistoryPage);
+  </script>
+</body>
+</html>

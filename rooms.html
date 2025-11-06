@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Management System</title>
+  <link rel="stylesheet" href="Tr1mstyle.css" />
+</head>
+<body>
+  <header>
+    <h1>OUR ROOM'S</h1>
+    <nav>
+  <a href="home.html">Home</a>
+  <a href="rooms.html">Rooms</a>    
+   <a href="food.html">Food Services</a>
+  <a href="booking.html">Booking</a>
+  <a href="management.html">Management</a>
+  <a href="about.html">About</a>
+  <button onclick="logoutUser()" class="logout-btn">
+    <a href="index.html">Logout</a>
+  </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="rooms">
+      <div class="room">
+        <h3>Single Bed Room</h3>
+        <img src="istockphoto-864908420-612x612.jpg" alt="Single Room" style="width: 250px;" height="167px"/>
+        <p>Perfect for solo travelers. ₹2000/night</p>
+        <a href="food.html">Book Now</a>
+      </div>
+      <div class="room">
+        <h3>Double Bed Room</h3>
+        <img src="istockphoto-120815166-612x612.jpg" alt="Double Room" style="width:250px;" height="167px"/>
+        <p>Great for two separate bed. ₹3000/night</p>
+        <a href="food.html">Book Now</a>
+      </div>
+      <div class="room">
+        <h3>Deluxe Room</h3>
+        <img src="istockphoto-104287144-612x612.jpg" alt="Deluxe Room" style="width:250px;" height="167px"/>
+        <p>Luxury experience. ₹5000/night</p>
+        <a href="food.html">Book Now</a>
+      </div>
+    </section><br>
+      <br>
+         <button class="action-btn" onclick="window.location.href='food.html'">Book you Rooms Now</button>
+
+  </main>
+  <footer>
+    <p>&copy; 2025 Hotel Paradise</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Management System</title>
+  <link rel="stylesheet" href="Tr1mstyle.css" />
+</head>
+<body>
+  <header>
+    <h1>Food Services</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="food.html">Food Services</a>
+      <a href="booking.html">Booking</a>
+      <a href="management.html">Management</a>
+      <a href="about.html">About</a>
+       <button onclick="logoutUser()" class="logout-btn"><a href="index.html">Logout</a></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="rooms"> <!-- Reusing same design as rooms section -->
+      <div class="room">
+        <h3>Breakfast</h3>
+        <img src="istockphoto-492301737-612x612.jpg" alt="Breakfast" style="width:250px;" height="167px"/>
+        <p>Includes: Idli, Dosa, Bread Omelette, Tea/Coffee. <br> ₹200 per person</p>
+        <a href="booking.html">Order Now</a>
+      </div>
+
+      <div class="room">
+        <h3>Lunch</h3>
+        <img src="images.jpeg" alt="Lunch" style="width:250px;" height="167px"/>
+        <p>Includes: Rice, Dal, Paneer/Chicken, Salad, Dessert. <br> ₹350 per person</p>
+        <a href="booking.html">Order Now</a>
+      </div>
+
+      <div class="room">
+        <h3>Dinner</h3>
+        <img src="download.jpeg" alt="Dinner" style="width:250px;" height="167px"/>
+        <p>Includes: Roti, Curry, Biryani Option, Sweet Dish. <br> ₹400 per person</p>
+        <a href="booking.html">Order Now</a>
+      </div>
+    </section><br><br>
+             <button class="action-btninfd" onclick="window.location.href='booking.html'">Book you Rooms Now</button>
+
+  </main>
+ <footer>
+    <p>&copy; 2025 Hotel Kalinga</p>
+  </footer>
+</body>
+</html>

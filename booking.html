@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Management System</title>
+  <link rel="stylesheet" href="Tr1mstyle.css" />
+</head>
+<body>
+  <header>
+    <h1>Book Your Stay</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="food.html">Food Services</a>
+      <a href="booking.html">Booking</a>
+      <a href="management.html">Management</a>
+      <a href="about.html">About</a>
+      <button onclick="logoutUser()" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <input type="tel" id="phone" placeholder="Phone Number" required />
+      <label for="numMembers">Number of Members:</label>
+      <input type="number" id="numMembers" min="1" value="1" required>
+
+
+      <select id="roomType" required>
+        <option value="">Select Room Type</option>
+        <option value="Single">Single - ₹2000/night</option>
+        <option value="Double">Double - ₹3000/night</option>
+        <option value="Deluxe">Deluxe - ₹5000/night</option>
+      </select>
+
+      <input type="date" id="checkIn" required />
+      
+      <div class="food-section">
+        <label>Food Services (Select one or more):</label>
+        <div class="food-options">
+          <label><input type="checkbox" name="food" value="breakfast"> Breakfast - ₹150</label>
+          <label><input type="checkbox" name="food" value="lunch"> Lunch - ₹300</label>
+          <label><input type="checkbox" name="food" value="dinner"> Dinner - ₹250</label>
+        </div>
+      </div>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Hotel Paradise</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
